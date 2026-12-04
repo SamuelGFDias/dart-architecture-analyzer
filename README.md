@@ -34,14 +34,14 @@ Static analysis tool for Flutter/Dart projects that extracts code metrics, compl
 
 **Windows PowerShell:**
 ```powershell
-git clone https://github.com/YOUR_USERNAME/dart-architecture-analyzer.git
+git clone https://github.com/SamuelGFDias/dart-architecture-analyzer.git
 cd dart-architecture-analyzer
 .\install.ps1
 ```
 
 **Linux/Mac:**
 ```bash
-git clone https://github.com/YOUR_USERNAME/dart-architecture-analyzer.git
+git clone https://github.com/SamuelGFDias/dart-architecture-analyzer.git
 cd dart-architecture-analyzer
 chmod +x install.sh
 ./install.sh
